@@ -1,4 +1,4 @@
-# Usagi-s-Tech-Doc
+# Usagi-Tech-Doc
 
 DOC
 
